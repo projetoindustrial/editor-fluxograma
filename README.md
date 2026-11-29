@@ -13,3 +13,12 @@ Editor de fluxograma de processo no navegador: arraste ativos (bomba, trocador d
 ## Rodar localmente
 
 `python -m http.server` na pasta e abrir `http://localhost:8000/`.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Planta Virtual](https://projetoindustrial.github.io/planta-virtual-site/): apresentação da simulação de plantas como grafo de equipamentos
+- [Caderno](https://projetoindustrial.github.io/caderno/): 61 módulos de cálculo de processo e hidráulica, offline
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->

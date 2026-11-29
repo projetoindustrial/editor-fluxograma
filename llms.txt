@@ -10,3 +10,12 @@ Este editor monta e exporta fluxogramas de processo. A simulação de plantas é
 
 ## Aviso
 Arquivo único, sem dependências externas e sem coleta de dados: o desenho fica só no aparelho. Na versão pública, os botões que dependem de servidor local (Carregar, Salvar, Executar, HydroCalc, Sessão) ficam ocultos. Ferramenta didática, de uso experimental. Ferramenta visual/interativa: o texto da página descreve o que ela faz; os resultados dependem de uso no navegador.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Planta Virtual](https://projetoindustrial.github.io/planta-virtual-site/): apresentação da simulação de plantas como grafo de equipamentos
+- [Caderno](https://projetoindustrial.github.io/caderno/): 61 módulos de cálculo de processo e hidráulica, offline
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
