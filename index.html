@@ -276,9 +276,11 @@ if(["localhost","127.0.0.1",""].indexOf(location.hostname)<0){
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Editor de Fluxograma — Planta Virtual", "applicationCategory": "DesignApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "url": "https://projetoindustrial.github.io/editor-fluxograma/", "description": "Editor visual de fluxogramas de processo (ativos, equipamentos e conexões) da Planta Virtual.", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
 </head>
 <body>
+<style>.pular{position:absolute;left:8px;top:-99px;z-index:2147483000;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
+<a class="pular" href="#conteudo" onclick="var m=document.getElementById('conteudo');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>
 <h1 class="sr-only">Editor de fluxograma de processo — Planta Virtual</h1>
 <noscript><p style="padding:16px;font-family:system-ui,sans-serif;color:#e6edf3;background:#0b1520">Este editor precisa de JavaScript. Ele permite desenhar fluxogramas de processo no navegador — arraste ativos (bomba, trocador de calor, PSV, tanque), conecte as portas e exporte em JSON. Para o projeto de simulação de plantas, veja a <a href="https://projetoindustrial.github.io/planta-virtual-site/" style="color:#7dd3fc">Planta Virtual</a>, que é uma página separada.</p></noscript>
-<div class="app" role="main">
+<div class="app" role="main" id="conteudo">
 
   <div class="sidebar" tabindex="0" role="region" aria-label="Paleta de componentes">
     <h2 class="sb-title">Ativos</h2>
