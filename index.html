@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#08263d">
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://projetoindustrial.github.io; script-src 'self' 'unsafe-inline' https://projetoindustrial.github.io; style-src 'self' 'unsafe-inline' https://projetoindustrial.github.io; font-src 'self' data: https://projetoindustrial.github.io; img-src 'self' data: blob: https:; connect-src 'self' blob: data: https://projetoindustrial.github.io http://localhost:8765; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
-<title>Editor de Fluxograma — Planta Virtual</title>
+<title>Editor de Fluxograma</title>
 <meta name="description" content="Editor de fluxograma de processo no navegador: arraste ativos (bomba, trocador de calor, PSV, tanque) e conecte as portas. Exporta JSON.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Editor de Fluxograma — Planta Virtual">
@@ -463,7 +463,7 @@ if(["localhost","127.0.0.1",""].indexOf(location.hostname)<0){
       <button class="btn" id="btnClear">Limpar</button>
       <button class="btn" id="btnCarregar" title="Carrega graph.json de um servidor local (só na versão local)">Carregar</button>
       <button class="btn" id="btnSalvar" title="Salva o grafo atual como graph.json no servidor local">Salvar</button>
-      <button class="btn primary" id="btnExport">Exportar JSON</button>
+      <button class="btn primary" id="btnExport">Exportar fluxograma</button>
       <button class="btn exec" id="btnExecutar" title="Executa o grafo (só na versão local)">▶ Executar</button>
       <button class="btn" id="btnHydroCalc" disabled
               title="Selecione um nó do tipo torre de resfriamento, válvula JT, rede hidráulica, placa de orifício, bomba de incêndio ou coluna de absorção para habilitar">
